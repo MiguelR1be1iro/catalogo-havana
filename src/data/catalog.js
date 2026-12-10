@@ -1,0 +1,55 @@
+const photo = (id) => `/images/${id}.jpg`
+
+export const categories = [
+  { id: 'todos', label: 'Tudo' },
+  { id: 'sedas', label: 'Sedas' },
+  { id: 'piteiras', label: 'Piteiras' },
+  { id: 'acessorios', label: 'Acessórios' },
+  { id: 'tabaco', label: 'Tabaco' },
+  { id: 'charutos', label: 'Charutos' },
+]
+
+// Seleção inicial baseada nas fotos enviadas. Nomes e disponibilidade podem ser ajustados no banco.
+export const localProducts = [
+  { id: '607843722', name: 'Piteiras decoradas', category: 'piteiras', brand: 'Havana', image: photo('607843722'), description: 'Modelos decorados em diferentes cores.' },
+  { id: '618542609', name: 'Bandejas ilustradas', category: 'acessorios', brand: 'Havana', image: photo('618542609'), description: 'Bandejas com estampas variadas.' },
+  { id: '618577404', name: 'Peças de vidro decoradas', category: 'acessorios', brand: 'Havana', image: photo('618577404'), description: 'Peças de vidro com ilustrações.' },
+  { id: '619481110', name: 'Estojos estampados', category: 'acessorios', brand: 'Havana', image: photo('619481110'), description: 'Estojos em estampas variadas.' },
+  { id: '619971621', name: 'Acessórios compactos', category: 'acessorios', brand: 'Havana', image: photo('619971621'), description: 'Peças compactas em diferentes cores.' },
+  { id: '619974097', name: 'Acessórios para o dia a dia', category: 'acessorios', brand: 'Havana', image: photo('619974097'), description: 'Seleção de acessórios e estojos.' },
+  { id: '620223743', name: 'Cones G-Rollz', category: 'sedas', brand: 'G-Rollz', image: photo('620223743'), description: 'Cones com diferentes estampas.' },
+  { id: '620388535', name: 'Cinzeiros ilustrados', category: 'acessorios', brand: 'Havana', image: photo('620388535'), description: 'Cinzeiros de cerâmica decorados.' },
+  { id: '620489518', name: 'Peças de vidro coloridas', category: 'acessorios', brand: 'Havana', image: photo('620489518'), description: 'Modelos em cores e formatos variados.' },
+  { id: '620860061', name: 'Dichavadores metálicos', category: 'acessorios', brand: 'Havana', image: photo('620860061'), description: 'Dichavadores com acabamento metálico.' },
+  { id: '620908963', name: 'Dichavadores temáticos', category: 'acessorios', brand: 'Havana', image: photo('620908963'), description: 'Modelos com acabamento colorido.' },
+  { id: '621814535', name: 'Isqueiros decorados', category: 'acessorios', brand: 'Havana', image: photo('621814535'), description: 'Isqueiros em diferentes estampas.' },
+  { id: '622050250', name: 'Acessórios em cores', category: 'acessorios', brand: 'Havana', image: photo('622050250'), description: 'Modelos em diferentes cores.' },
+  { id: '623292592', name: 'Bandejas Squadafum', category: 'acessorios', brand: 'Squadafum', image: photo('623292592'), description: 'Bandejas em cores variadas.' },
+  { id: '624526221', name: 'Estojos e bolsas', category: 'acessorios', brand: 'Havana', image: photo('624526221'), description: 'Modelos em diferentes formatos.' },
+  { id: '624732505', name: 'Potes com tampa de bambu', category: 'acessorios', brand: 'Havana', image: photo('624732505'), description: 'Potes de vidro com tampa de bambu.' },
+  { id: '627156734', name: 'Dichavadores HNGS', category: 'acessorios', brand: 'HNGS', image: photo('627156734'), description: 'Modelos em várias cores.' },
+  { id: '628547084', name: 'Sedas King', category: 'sedas', brand: 'King', image: photo('628547084'), description: 'Papéis para enrolar em versões diferentes.' },
+  { id: '631453081', name: 'Cinzeiros Rick and Morty', category: 'acessorios', brand: 'Havana', image: photo('631453081'), description: 'Coleção de cinzeiros ilustrados.' },
+  { id: '639568076', name: 'Sedas Bem Bolado', category: 'sedas', brand: 'Bem Bolado', image: photo('639568076'), description: 'Papéis em diferentes tamanhos.' },
+  { id: '639571054', name: 'Sedas Bem Bolado Hemp', category: 'sedas', brand: 'Bem Bolado', image: photo('639571054'), description: 'Papéis hemp em versões coloridas.' },
+  { id: '639601415', name: 'Seda Premium Rosa', category: 'sedas', brand: 'Premium', image: photo('639601415'), description: 'Seda rosa com filtros.' },
+  { id: '639727597', name: 'Sedas Elements', category: 'sedas', brand: 'Elements', image: photo('639727597'), description: 'Papéis ultra finos em tamanho king size slim.' },
+  { id: '639748460', name: 'Sedas Tatu do Bem', category: 'sedas', brand: 'Tatu do Bem', image: photo('639748460'), description: 'Papéis king size brown.' },
+  { id: '639761340', name: 'Sedas Pay-Pay', category: 'sedas', brand: 'Pay-Pay', image: photo('639761340'), description: 'Papéis slim em diferentes versões.' },
+  { id: '639895782', name: 'Sedas com estampas', category: 'sedas', brand: 'Havana', image: photo('639895782'), description: 'Seleção de papéis ilustrados.' },
+  { id: '640137523', name: 'Sedas e piteiras', category: 'piteiras', brand: 'Havana', image: photo('640137523'), description: 'Opções de tamanhos e formatos.' },
+  { id: '640436495', name: 'Sedas RAW', category: 'sedas', brand: 'RAW', image: photo('640436495'), description: 'Papéis RAW em versões clássicas.' },
+  { id: '640817291', name: 'Sedas OCB', category: 'sedas', brand: 'OCB', image: photo('640817291'), description: 'Papéis em diferentes gramaturas e tamanhos.' },
+  { id: '640922146', name: 'Sedas Bem Bolado', category: 'sedas', brand: 'Bem Bolado', image: photo('640922146'), description: 'Seleção em diferentes tamanhos.' },
+  { id: '641141027', name: 'Sedas Smoking', category: 'sedas', brand: 'Smoking', image: photo('641141027'), description: 'Papéis em tamanhos variados.' },
+  { id: '641246640', name: 'Piteiras e filtros', category: 'piteiras', brand: 'Havana', image: photo('641246640'), description: 'Modelos e tamanhos variados.' },
+  { id: '641277816', name: 'Piteiras Bem Bolado', category: 'piteiras', brand: 'Bem Bolado', image: photo('641277816'), description: 'Piteiras em diferentes tamanhos.' },
+  { id: '641326155', name: 'Sedas Bem Bolado Pop', category: 'sedas', brand: 'Bem Bolado', image: photo('641326155'), description: 'Papéis em tamanhos large e slim.' },
+  { id: '641745828', name: 'Sedas Puff', category: 'sedas', brand: 'Puff', image: photo('641745828'), description: 'Papéis brancos e sem branqueamento.' },
+  { id: '642500250', name: 'Piteiras de vidro', category: 'piteiras', brand: 'Havana', image: photo('642500250'), description: 'Piteiras reutilizáveis em vidro.' },
+  { id: '643016601', name: 'Filtros e piteiras', category: 'piteiras', brand: 'Havana', image: photo('643016601'), description: 'Filtros em diversos tamanhos.' },
+  { id: '643212479', name: 'Piteiras ilustradas', category: 'piteiras', brand: 'Puff / To.Na.Bê', image: photo('643212479'), description: 'Modelos em estampas variadas.' },
+  { id: '658578113', name: 'Charutos Dona Flor', category: 'charutos', brand: 'Dona Flor', image: photo('658578113'), description: 'Categoria consultada presencialmente.' },
+]
+
+export const restrictedCategories = new Set(['tabaco', 'charutos'])
